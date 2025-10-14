@@ -1,0 +1,11 @@
+@min_api_aot_HostAddress = http://localhost:5000
+
+GET {{min_api_aot_HostAddress}}/todos/
+Accept: application/json
+
+###
+
+GET {{min_api_aot_HostAddress}}/todos/1
+Accept: application/json
+
+###
